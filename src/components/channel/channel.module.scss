@@ -3,6 +3,10 @@
   cursor: pointer;
 }
 
+.container::after {
+  pointer-events: none;
+}
+
 .container.disableHover {
   pointer-events: none;
 

@@ -564,6 +564,8 @@ export const PageLayout = ({ servers, activeServerSlug, activeServerData, frontP
             <div
               className={styles.arrowIcon}
               onClick={() => setMobileOpen(!mobileOpen)}
+              role="button"
+              aria-label="Back to chat"
             >
               <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">
                 <path d="M11.293 4.707 17.586 11H4v2h13.586l-6.293 6.293 1.414 1.414L21.414 12l-8.707-8.707-1.414 1.414z" />
@@ -604,11 +606,14 @@ export const PageLayout = ({ servers, activeServerSlug, activeServerData, frontP
         className={cx(styles.messageColumn, {
           [styles.open]: mobileOpen,
         })}
+        data-testid="chat"
       >
         <div className={styles.messageHeader}>
           <div
             className={styles.arrowIcon}
             onClick={() => setMobileOpen(!mobileOpen)}
+            role="button"
+            aria-label="Show channels"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24">
               <path d="M11.293 4.707 17.586 11H4v2h13.586l-6.293 6.293 1.414 1.414L21.414 12l-8.707-8.707-1.414 1.414z" />

@@ -20,7 +20,7 @@ export const ChannelList = ({
   channels,
 }: ChannelsListProps) => {
   return (
-    <div className={styles.container}>
+    <div className={styles.container} data-testid="channel-list">
       <div className={styles.name}>
         <svg
           className={styles.icon}

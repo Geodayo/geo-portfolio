@@ -29,6 +29,10 @@ export function FrontPage({ serverSlug, channelSlug }: FrontPageProps) {
     }
   }, [serverSlug, activeSlug, router]);
 
+  useEffect(() => {
+    document.documentElement.dataset.hydrated = 'true';
+  }, []);
+
   const activeServerData = activeSlug
     ? (serverDetails[activeSlug] as ServerDetailData) ?? null
     : null;

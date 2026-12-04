@@ -25,6 +25,8 @@ export const Server = ({ name, thumbnail, active = false, iconOnly = false, serv
         className={cx(styles.thumbnail, { [styles.iconOnly]: iconOnly })}
         style={{ backgroundImage: `url(${thumbnail})` }}
         onClick={serverLink}
+        role="button"
+        aria-label={name}
       >
         <div className={styles.name}>
           <span className={styles.text}>{name}</span>

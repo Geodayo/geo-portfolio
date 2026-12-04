@@ -24,7 +24,7 @@ export default function RootLayout({
             enhanced measurement tracks client-side route changes (history
             events) on its own, so this one config call covers the whole
             SPA. */}
-        {process.env.NODE_ENV === "production" && (
+        {process.env.NODE_ENV === "production" && !process.env.DISABLE_ANALYTICS && (
           <>
             <Script
               src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
